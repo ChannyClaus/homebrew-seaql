@@ -3,11 +3,16 @@ class Seaql < Formula
 
   desc "Unified CLI for MySQL, PostgreSQL, and SQLite databases"
   homepage "https://github.com/ChannyClaus/seaql"
-  url "https://files.pythonhosted.org/packages/78/46/3b90de27f6a73e20f0b64a21ab961446cce2a650728900d11a0c39e92c1f/seaql-0.1.4.tar.gz"
-  sha256 "0c1154a0799ad2da7819eb4c36324d063d2d912870e375e7cf5d20667eb49893"
+  url "https://files.pythonhosted.org/packages/a3/f8/3e5f87a75e51e1f92bf0734a604ca9076ea1a145d55966d6c9256ffe944b/seaql-0.2.0.tar.gz"
+  sha256 "fd4b94519b03b242278ca0105d821a0dbbfe579e2e7d9e1485e91033833edde3"
   license "BSD-3-Clause"
 
   depends_on "python@3.13"
+
+  resource "asciichartpy" do
+    url "https://files.pythonhosted.org/packages/41/3a/b01436be647f881515ec2f253616bf4a40c1d27d02a69e7f038e27fcdf81/asciichartpy-1.5.25.tar.gz"
+    sha256 "63a305302b2aad51da288b58226009b7b0313eba7d8e2452d5a21a13fcf44d74"
+  end
 
   resource "cffi" do
     url "https://files.pythonhosted.org/packages/eb/56/b1ba7935a17738ae8453301356628e8147c79dbb825bcbc73dc7401f9846/cffi-2.0.0.tar.gz"
@@ -112,6 +117,11 @@ class Seaql < Formula
   resource "setproctitle" do
     url "https://files.pythonhosted.org/packages/8d/48/49393a96a2eef1ab418b17475fb92b8fcfad83d099e678751b05472e69de/setproctitle-1.3.7.tar.gz"
     sha256 "bc2bc917691c1537d5b9bca1468437176809c7e11e5694ca79a9ca12345dcb9e"
+  end
+
+  resource "setuptools" do
+    url "https://files.pythonhosted.org/packages/4f/db/cfac1baf10650ab4d1c111714410d2fbb77ac5a616db26775db562c8fab2/setuptools-82.0.1.tar.gz"
+    sha256 "7d872682c5d01cfde07da7bccc7b65469d3dca203318515ada1de5eda35efbf9"
   end
 
   resource "sqlglot" do
